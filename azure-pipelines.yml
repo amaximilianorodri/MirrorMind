@@ -1,0 +1,28 @@
+trigger:
+  - main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+# FASE 1: Integración Continua (CI)
+stages:
+- stage: CI
+  displayName: "Integración Continua"
+  jobs:
+  - job: build
+    displayName: "Validación del prototipo MirrorMind"
+    steps:
+    - script: echo "Ejecutando CI para MirrorMind 🚀"
+      displayName: "Pipeline de validación"
+
+# FASE 2: Despliegue Continuo (CD simulado)
+- stage: CD
+  displayName: "Despliegue Continuo Simulado"
+  dependsOn: CI
+  condition: succeeded()
+  jobs:
+  - job: deploy
+    displayName: "Simulación de despliegue"
+    steps:
+    - script: echo "Desplegando prototipo MirrorMind en entorno de pruebas 🌐"
+      displayName: "Publicación a entorno de testing"
