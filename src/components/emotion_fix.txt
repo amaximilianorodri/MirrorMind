@@ -1,8 +1,0 @@
-            {data.emotions.map((emotion) => 
-              React.createElement(EmotionBar, {
-                key: emotion.name,
-                name: emotion.name,
-                value: emotion.value,
-                color: emotion.color
-              })
-            )}

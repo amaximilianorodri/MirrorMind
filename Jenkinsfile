@@ -4,7 +4,7 @@ pipeline {
 
     environment {
 
-        NETLIFY_AUTH_TOKEN = 'nfp_389FBTWXHz2YDQVfqgbppfgE6tZ2U92T70bf'
+        NETLIFY_AUTH_TOKEN = credentials('netlify-auth-token')
         
 
         NETLIFY_SITE_ID = '521a2993-5862-4d1d-9dfc-9c1d3e9f2102'
